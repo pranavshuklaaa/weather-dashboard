@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<!-- This is a modern web page -->
+<html lang="en">
+<!-- Page starts, in English -->
+
+<head>
+    <!-- Information about the page -->
+    <meta charset="UTF-8">
+    <!-- Shows symbols like ° correctly -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Fits phone screens -->
+    <title>SkyCast</title>
+    <!-- Name on the browser tab -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Connects the design file -->
+</head>
+<!-- Information ends -->
+
+<body>
+    <!-- Visible part starts -->
+    <main class="card">
+        <!-- The weather box -->
+        <h1>SkyCast</h1>
+        <!-- Big heading -->
+        <div class="search">
+            <!-- Search area starts -->
+            <input type="text" id="city" placeholder="Enter city name">
+            <!-- Typing box -->
+            <button id="searchBtn">Search</button>
+            <!-- Search button -->
+        </div>
+        <!-- Search area ends -->
+        <h2 id="cityName">Your city</h2>
+        <!-- City name appears here -->
+        <p id="temp">--°C</p>
+        <!-- Temperature appears here -->
+        <p id="condition">Search to see the weather</p>
+        <!-- Condition appears here -->
+        <p id="details"></p>
+        <!-- Humidity and wind appear here -->
+    </main>
+    <!-- Weather box ends -->
+    <script src="script.js"></script>
+    <!-- Connects the working code -->
+</body>
+<!-- Visible part ends -->
+
+</html>
+<!-- Page ends -->

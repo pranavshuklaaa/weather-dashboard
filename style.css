@@ -1,0 +1,76 @@
+body {
+    /* The whole page */
+    margin: 0;
+    /* No outer space */
+    min-height: 100vh;
+    /* Full screen height */
+    display: flex;
+    /* Flexible layout */
+    justify-content: center;
+    /* Centre left to right */
+    align-items: center;
+    /* Centre top to bottom */
+    font-family: Arial, sans-serif;
+    /* Text style */
+    background: linear-gradient(160deg, #123c69, #2f6f9f);
+    /* Blue colour blend */
+}
+
+.card {
+    /* The weather box */
+    width: min(320px, 80vw);
+    /* Fits laptop and phone */
+    padding: 30px;
+    /* Space inside */
+    text-align: center;
+    /* Text in the middle */
+    color: white;
+    /* White text */
+    background: rgba(255, 255, 255, 0.12);
+    /* See-through white */
+    border-radius: 20px;
+    /* Round corners */
+}
+
+.search {
+    /* Search area */
+    display: flex;
+    /* Box and button side by side */
+    gap: 8px;
+    /* Space between them */
+}
+
+input,
+button {
+    /* Both box and button */
+    padding: 10px;
+    /* Space inside */
+    border: none;
+    /* No outline */
+    border-radius: 8px;
+    /* Round corners */
+}
+
+input {
+    /* Typing box */
+    flex: 1;
+    /* Takes remaining space */
+    min-width: 0;
+    /* Can shrink */
+}
+
+button {
+    /* Search button */
+    cursor: pointer;
+    /* Hand on hover */
+    background: #ffd166;
+    /* Yellow colour */
+}
+
+#temp {
+    /* Temperature */
+    font-size: 56px;
+    /* Very big */
+    margin: 10px 0;
+    /* Space above and below */
+}
